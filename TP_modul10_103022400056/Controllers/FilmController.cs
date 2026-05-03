@@ -7,14 +7,12 @@ public class FilmController : ControllerBase
 {
     private static FilmService service = new FilmService();
 
-    // GET semua film
     [HttpGet]
     public ActionResult GetAll()
     {
         return Ok(service.GetAll());
     }
 
-    // GET berdasarkan index
     [HttpGet("{index}")]
     public ActionResult GetByIndex(int index)
     {
@@ -26,7 +24,6 @@ public class FilmController : ControllerBase
         return Ok(film);
     }
 
-    // POST tambah film
     [HttpPost]
     public ActionResult AddFilm(Film film)
     {
@@ -37,7 +34,6 @@ public class FilmController : ControllerBase
         return Ok();
     }
 
-    // DELETE film
     [HttpDelete("{index}")]
     public ActionResult DeleteFilm(int index)
     {
