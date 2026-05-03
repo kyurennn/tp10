@@ -1,0 +1,6 @@
+@TP_modul10_103022400056_HostAddress = http://localhost:5264
+
+GET {{TP_modul10_103022400056_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
